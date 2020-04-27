@@ -20,6 +20,8 @@ This page describes the process/subtasks need for this project.
 
 * May be a good time to add the endpoint `systems/<system_id>/stops/<stop_id>/schedule`, this will be a decent amount of work though.
 
+* Also the endpoint `systems/<system_id>/routes/<route_id>/schedule`?
+
 ## Enrich existing tables: `stop`, `route`, `trip`, `trip_stop_time`
 
 * Add columns to these tables that are present in the static spec but missing from the DB.
