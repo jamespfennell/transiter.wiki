@@ -1,1 +1,1 @@
-Welcome to the transiter wiki!
+Welcome to the Transiter wiki!
