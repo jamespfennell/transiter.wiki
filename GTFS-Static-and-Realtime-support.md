@@ -12,9 +12,9 @@ This page describes the process/subtasks need for this project.
 
 * Add `systems/<system_id>/agencies` and `systems/<system_id>/agencies/<agency_id>` endpoints.
 
-## Add scheduled service exceptions
+## Add scheduled service exceptions and frequencies
 
-* Add a new table to store the contents of `calendar_dates.txt`.
+* Add a new table to store the contents of `calendar_dates.txt` and `frequencies.txt`.
 
 * Will need to create dummy entries in `scheduled_service` for services that don't appear in `calendar.txt`.
 
