@@ -1,0 +1,1 @@
+Transiter 0.5 will introduce support for the important parts of GTFS Static and all of GTFS Realtime.
