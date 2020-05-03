@@ -22,6 +22,10 @@ This page describes the process/subtasks need for this project.
 
 * Also the endpoint `systems/<system_id>/routes/<route_id>/schedule`?
 
+* Will need to update service map trip filtering for "weekend", etc.
+
+* Smoke test using LIRR, which currently doesn't work because of this.
+
 ## Enrich existing tables: `stop`, `route`, `trip`, `trip_stop_time`
 
 * Add columns to these tables that are present in the static spec but missing from the DB.
